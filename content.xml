@@ -1,0 +1,1010 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260601231950URQ74F</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260601231950SKQNTO</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Exploramos nuestro entorno</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>José Francisco Azor Cruz</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto interdisciplinar para 2.º de Primaria sobre el conocimiento y exploración en el entorno próximo, fomentando el trabajo cooperativo, la competencia digital, la investigación y la participación activa del alumnado. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780341441443</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>9e15dc67-2fa6-4add-9f46-8b6942a02fea</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>9e15dc67-2fa6-4add-9f46-8b6942a02fea</odePageId>
+      <odeBlockId>block-1780313289123-yicmm1bjs</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>9e15dc67-2fa6-4add-9f46-8b6942a02fea</odePageId>
+          <odeBlockId>block-1780313289123-yicmm1bjs</odeBlockId>
+          <odeIdeviceId>idevice-1780313289119-jw845tycm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1><strong>🌍 Exploramos nuestro entorno</strong><br /></h1>
+<p><br /></p>
+<p>Bienvenidos a nuestro proyecto.</p>
+<p>Durante las próximas semanas vamos a conocer mejor nuestro colegio, nuestro barrio y los lugares más importantes de nuestro entorno.</p>
+<p>Aprenderemos a observar, investigar, trabajar en equipo y utilizar herramientas digitales de forma segura y responsable.</p>
+<p>Además, realizaremos actividades, juegos, búsquedas de información y crearemos un producto final para compartir todo lo aprendido.</p>
+<p>¿Estáis preparados para convertiros en exploradores de nuestro entorno?</p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_01_00.png" title="Niños explorando su entorno" width="1536" height="1024" alt="" /><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780313289119-jw845tycm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1><strong>🌍 Exploramos nuestro entorno</strong><br /></h1>\n<p><br /></p>\n<p>Bienvenidos a nuestro proyecto.</p>\n<p>Durante las próximas semanas vamos a conocer mejor nuestro colegio, nuestro barrio y los lugares más importantes de nuestro entorno.</p>\n<p>Aprenderemos a observar, investigar, trabajar en equipo y utilizar herramientas digitales de forma segura y responsable.</p>\n<p>Además, realizaremos actividades, juegos, búsquedas de información y crearemos un producto final para compartir todo lo aprendido.</p>\n<p>¿Estáis preparados para convertiros en exploradores de nuestro entorno?</p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_01_00.png\" title=\"Niños explorando su entorno\" width=\"1536\" height=\"1024\" alt=\"\" /><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309377581-keh16ecza</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Presentación del Proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Presentación del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Presentación del Proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309377581-keh16ecza</odePageId>
+      <odeBlockId>block-1780314501573-mt46v5hq3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309377581-keh16ecza</odePageId>
+          <odeBlockId>block-1780314501573-mt46v5hq3</odeBlockId>
+          <odeIdeviceId>idevice-1780314501564-d4c8744cb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Presentación del proyecto: <br />🌍Exploramos nuestro entorno</h1>
+<p><br /></p>
+<h2>👦Nivel:</h2>
+<p>2º de Educación Primaria</p>
+<h2>📅Temporalización:</h2>
+<p>Aproximadamente 3 semanas (10 sesiones).</p>
+<h2>📚Áreas implicadas:</h2>
+<p>Conocimiento del Medio<br />Lengua Castellana<br />Educación Artística<br />Competencia Digital</p>
+<h2><br />🌍Idioma:</h2>
+<p>Castellano</p>
+<h2>🔎Descripción:</h2>
+<p><br />Este proyecto pretende que el alumnado conozca mejor su entorno más cercano: el colegio, el barrio y algunos espacios importantes de su localidad.</p>
+<p>A través de actividades de observación, investigación, trabajo cooperativo y uso de herramientas digitales, los niños y niñas recopilarán información y elaborarán un producto final en el que compartirán lo aprendido.</p>
+<p>Además de los contenidos curriculares, se trabajarán habilidades relacionadas con la competencia digital, el trabajo en equipo, la comunicación oral y el respeto por el entorno.</p>
+<h2> <br />💡Justificación:</h2>
+<p>La elección de este proyecto surge tras la reflexión realizada sobre mi práctica docente. He comprobado que el alumnado aprende mejor cuando los contenidos están relacionados con situaciones cercanas y significativas para ellos.</p>
+<p>El conocimiento del entorno próximo favorece la motivación, la participación activa y la conexión entre los aprendizajes escolares y la vida cotidiana.</p>
+<p>Por ello, se plantea una propuesta basada en metodologías activas, donde el alumnado investiga, observa, colabora y utiliza herramientas digitales adaptadas a su edad para construir sus propios aprendizajes.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_03_45.png" title="Explorando nuestro entorno" width="1448" height="1086" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780314501564-d4c8744cb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Presentación del proyecto: <br />🌍Exploramos nuestro entorno</h1>\n<p><br /></p>\n<h2>👦Nivel:</h2>\n<p>2º de Educación Primaria</p>\n<h2>📅Temporalización:</h2>\n<p>Aproximadamente 3 semanas (10 sesiones).</p>\n<h2>📚Áreas implicadas:</h2>\n<p>Conocimiento del Medio<br />Lengua Castellana<br />Educación Artística<br />Competencia Digital</p>\n<h2><br />🌍Idioma:</h2>\n<p>Castellano</p>\n<h2>🔎Descripción:</h2>\n<p><br />Este proyecto pretende que el alumnado conozca mejor su entorno más cercano: el colegio, el barrio y algunos espacios importantes de su localidad.</p>\n<p>A través de actividades de observación, investigación, trabajo cooperativo y uso de herramientas digitales, los niños y niñas recopilarán información y elaborarán un producto final en el que compartirán lo aprendido.</p>\n<p>Además de los contenidos curriculares, se trabajarán habilidades relacionadas con la competencia digital, el trabajo en equipo, la comunicación oral y el respeto por el entorno.</p>\n<h2> <br />💡Justificación:</h2>\n<p>La elección de este proyecto surge tras la reflexión realizada sobre mi práctica docente. He comprobado que el alumnado aprende mejor cuando los contenidos están relacionados con situaciones cercanas y significativas para ellos.</p>\n<p>El conocimiento del entorno próximo favorece la motivación, la participación activa y la conexión entre los aprendizajes escolares y la vida cotidiana.</p>\n<p>Por ello, se plantea una propuesta basada en metodologías activas, donde el alumnado investiga, observa, colabora y utiliza herramientas digitales adaptadas a su edad para construir sus propios aprendizajes.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_03_45.png\" title=\"Explorando nuestro entorno\" width=\"1448\" height=\"1086\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309409632-c64mxqk6r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. ¿Qué vamos a aprender?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309409632-c64mxqk6r</odePageId>
+      <odeBlockId>block-1780323296426-sv3ui08aq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309409632-c64mxqk6r</odePageId>
+          <odeBlockId>block-1780323296426-sv3ui08aq</odeBlockId>
+          <odeIdeviceId>idevice-1780323296424-rl4gvbrlo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>¿Qué vamos a aprender?</h1>
+<p><br />Durante este proyecto aprenderemos a:</p>
+<p>✅ Conocer mejor nuestro colegio y nuestro entorno.</p>
+<p>✅ Observar y recoger información.</p>
+<p>✅ Trabajar en equipo respetando a nuestros compañeros.</p>
+<p>✅ Utilizar herramientas digitales de forma segura y responsable.</p>
+<p>✅ Explicar nuestras ideas de forma oral y escrita.</p>
+<p>✅ Elaborar un producto final para compartir lo aprendido.</p>
+<p><br /></p>
+<h2>¿Cómo vamos a trabajar?</h2>
+<p><br />👫 En parejas.</p>
+<p>👨‍👩‍👧‍👦 En pequeños grupos.</p>
+<p>💻 Utilizando herramientas digitales.</p>
+<p>🎨 Realizando actividades creativas.</p>
+<p>🔎 Investigando nuestro entorno.</p>
+<p>📢 Compartiendo nuestros descubrimientos.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_06_24.png" title="¿Qué vamos a aprender?" width="1448" height="1086" alt="¿Qué vamos a aprender?" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780323296424-rl4gvbrlo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>¿Qué vamos a aprender?</h1>\n<p><br />Durante este proyecto aprenderemos a:</p>\n<p>✅ Conocer mejor nuestro colegio y nuestro entorno.</p>\n<p>✅ Observar y recoger información.</p>\n<p>✅ Trabajar en equipo respetando a nuestros compañeros.</p>\n<p>✅ Utilizar herramientas digitales de forma segura y responsable.</p>\n<p>✅ Explicar nuestras ideas de forma oral y escrita.</p>\n<p>✅ Elaborar un producto final para compartir lo aprendido.</p>\n<p><br /></p>\n<h2>¿Cómo vamos a trabajar?</h2>\n<p><br />👫 En parejas.</p>\n<p>👨‍👩‍👧‍👦 En pequeños grupos.</p>\n<p>💻 Utilizando herramientas digitales.</p>\n<p>🎨 Realizando actividades creativas.</p>\n<p>🔎 Investigando nuestro entorno.</p>\n<p>📢 Compartiendo nuestros descubrimientos.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_06_24.png\" title=\"¿Qué vamos a aprender?\" width=\"1448\" height=\"1086\" alt=\"¿Qué vamos a aprender?\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309427966-h31nlb172</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309427966-h31nlb172</odePageId>
+      <odeBlockId>block-1780324664121-72y5js2zp</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309427966-h31nlb172</odePageId>
+          <odeBlockId>block-1780324664121-72y5js2zp</odeBlockId>
+          <odeIdeviceId>idevice-1780324664110-5ri0wxqon</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>🎯 Producto final</h1>
+<h2><br />¿Qué vamos a crear?</h2>
+<p><br />Al finalizar el proyecto realizaremos un mural colaborativo titulado:</p>
+<h3>🌍 “Así es nuestro entorno”</h3>
+<p><br />En él recogeremos todo lo que hemos aprendido sobre nuestro colegio, nuestro barrio y otros lugares importantes de nuestro entorno.</p>
+<h2>¿Qué incluirá?</h2>
+<p>✅ Fotografías.<br />✅ Dibujos.<br />✅ Frases sencillas.<br />✅ Información recopilada.<br />✅ Observaciones realizadas durante las actividades.<br />✅ Explicaciones elaboradas por el alumnado.</p>
+<h2>¿Cómo lo presentaremos?</h2>
+<p>Cada grupo explicará una parte del mural al resto de la clase.</p>
+<p>Compartiremos nuestros descubrimientos y mostraremos todo lo aprendido durante el proyecto.</p>
+<h2>¿Qué aprenderemos con este trabajo?</h2>
+<p>🗣️ Expresión oral.<br />🤝 Trabajo cooperativo.<br />🔎 Investigación.<br />💻 Competencia digital.<br />🌱 Conocimiento y cuidado del entorno.</p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 16_44_58.png" width="1536" height="1024" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780324664110-5ri0wxqon","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>🎯 Producto final</h1>\n<h2><br />¿Qué vamos a crear?</h2>\n<p><br />Al finalizar el proyecto realizaremos un mural colaborativo titulado:</p>\n<h3>🌍 “Así es nuestro entorno”</h3>\n<p><br />En él recogeremos todo lo que hemos aprendido sobre nuestro colegio, nuestro barrio y otros lugares importantes de nuestro entorno.</p>\n<h2>¿Qué incluirá?</h2>\n<p>✅ Fotografías.<br />✅ Dibujos.<br />✅ Frases sencillas.<br />✅ Información recopilada.<br />✅ Observaciones realizadas durante las actividades.<br />✅ Explicaciones elaboradas por el alumnado.</p>\n<h2>¿Cómo lo presentaremos?</h2>\n<p>Cada grupo explicará una parte del mural al resto de la clase.</p>\n<p>Compartiremos nuestros descubrimientos y mostraremos todo lo aprendido durante el proyecto.</p>\n<h2>¿Qué aprenderemos con este trabajo?</h2>\n<p>🗣️ Expresión oral.<br />🤝 Trabajo cooperativo.<br />🔎 Investigación.<br />💻 Competencia digital.<br />🌱 Conocimiento y cuidado del entorno.</p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 16_44_58.png\" width=\"1536\" height=\"1024\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309452334-sb5grb0ip</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Recursos para el alumnado</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Recursos para el alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309452334-sb5grb0ip</odePageId>
+      <odeBlockId>block-1780326480418-k91gm4lbw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309452334-sb5grb0ip</odePageId>
+          <odeBlockId>block-1780326480418-k91gm4lbw</odeBlockId>
+          <odeIdeviceId>idevice-1780326480415-zps2yng9h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>📚 Recursos para el alumnado</h1>
+<h2><br />¿Para qué sirven estos recursos?</h2>
+<p><br />En esta página encontrarás materiales que te ayudarán a aprender durante el proyecto.</p>
+<p>Podrás acceder a vídeos, juegos interactivos, mapas, actividades y recursos digitales relacionados con nuestro entorno.</p>
+<p>Utiliza estos materiales de forma responsable y pide ayuda cuando la necesites.</p>
+<h2> <br />🌍 Padlet del proyecto</h2>
+<p><br />En este mural digital encontrarás todos los recursos organizados para trabajar durante el proyecto.</p>
+<p><a href="https://padlet.com/josefranciscoazorcruz/recursos-para-el-proyecto-exploramos-nuestro-entorno-lbhms0qt93uccvmt" title="">👉 Acceder al Padlet del proyecto</a></p>
+<p><strong>📌 Recuerda:</strong> utiliza estos recursos con ayuda de tu profesor o profesora y navega siempre de forma segura y responsable.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 17_25_27.png" width="1536" height="1024" alt="" /></p>
+<h3>📚 Recursos disponibles en el Padlet</h3>
+<p>🎥 Vídeos educativos.<br />🎮 Juegos interactivos.<br />🗺️ Mapas y localización.<br />🔍 Actividades de investigación.<br />💻 Herramientas digitales.<br />📝 Actividades para aprender sobre nuestro entorno.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780326480415-zps2yng9h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>📚 Recursos para el alumnado</h1>\n<h2><br />¿Para qué sirven estos recursos?</h2>\n<p><br />En esta página encontrarás materiales que te ayudarán a aprender durante el proyecto.</p>\n<p>Podrás acceder a vídeos, juegos interactivos, mapas, actividades y recursos digitales relacionados con nuestro entorno.</p>\n<p>Utiliza estos materiales de forma responsable y pide ayuda cuando la necesites.</p>\n<h2> <br />🌍 Padlet del proyecto</h2>\n<p><br />En este mural digital encontrarás todos los recursos organizados para trabajar durante el proyecto.</p>\n<p><a href=\"https://padlet.com/josefranciscoazorcruz/recursos-para-el-proyecto-exploramos-nuestro-entorno-lbhms0qt93uccvmt\" title=\"\">👉 Acceder al Padlet del proyecto</a></p>\n<p><strong>📌 Recuerda:</strong> utiliza estos recursos con ayuda de tu profesor o profesora y navega siempre de forma segura y responsable.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 17_25_27.png\" width=\"1536\" height=\"1024\" alt=\"\" /></p>\n<h3>📚 Recursos disponibles en el Padlet</h3>\n<p>🎥 Vídeos educativos.<br />🎮 Juegos interactivos.<br />🗺️ Mapas y localización.<br />🔍 Actividades de investigación.<br />💻 Herramientas digitales.<br />📝 Actividades para aprender sobre nuestro entorno.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309495786-7xgdic3r9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Herramientas digitales</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Herramientas digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309495786-7xgdic3r9</odePageId>
+      <odeBlockId>block-1780328462065-md6p8480q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309495786-7xgdic3r9</odePageId>
+          <odeBlockId>block-1780328462065-md6p8480q</odeBlockId>
+          <odeIdeviceId>idevice-1780328462059-uhsh1vnop</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>💻 Herramientas digitales</h1>
+<h2><br />¿Para qué usamos estas herramientas?</h2>
+<p><br />Durante el proyecto utilizaremos diferentes herramientas digitales para aprender, investigar, crear y compartir información.</p>
+<p>Estas herramientas nos ayudarán a trabajar mejor, organizar nuestras ideas y elaborar nuestro producto final.</p>
+<h2>🌐 Symbaloo del docente</h2>
+<p><br />En este espacio se recogen herramientas y recursos digitales que utilizo en mi día a día como tutor para preparar actividades, organizar materiales y trabajar contenidos con el alumnado.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAA2UKksEAA41_W3gEqA==" title="">👉 Acceder al Symbaloo</a></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 17_46_11.png" width="1536" height="1024" alt="" /><br /></p>
+<h4><strong>¿Qué herramientas podemos encontrar?</strong></h4>
+<p>Estas herramientas ayudan al profesorado a crear actividades, buscar recursos, adaptar materiales y mejorar el aprendizaje del alumnado.</p>
+<p>✅ Canva<br />✅ Wordwall<br />✅ Kahoot<br />✅ Liveworksheets<br />✅ Genially<br />✅ ARASAAC<br />✅ INTEF<br />✅ YouTube educativo</p>
+<p><strong>Recuerda</strong><br />Utilizaremos estas herramientas siempre con ayuda del maestro y de forma segura, responsable y adecuada a nuestra edad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780328462059-uhsh1vnop","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>💻 Herramientas digitales</h1>\n<h2><br />¿Para qué usamos estas herramientas?</h2>\n<p><br />Durante el proyecto utilizaremos diferentes herramientas digitales para aprender, investigar, crear y compartir información.</p>\n<p>Estas herramientas nos ayudarán a trabajar mejor, organizar nuestras ideas y elaborar nuestro producto final.</p>\n<h2>🌐 Symbaloo del docente</h2>\n<p><br />En este espacio se recogen herramientas y recursos digitales que utilizo en mi día a día como tutor para preparar actividades, organizar materiales y trabajar contenidos con el alumnado.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAA2UKksEAA41_W3gEqA==\" title=\"\">👉 Acceder al Symbaloo</a></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 17_46_11.png\" width=\"1536\" height=\"1024\" alt=\"\" /><br /></p>\n<h4><strong>¿Qué herramientas podemos encontrar?</strong></h4>\n<p>Estas herramientas ayudan al profesorado a crear actividades, buscar recursos, adaptar materiales y mejorar el aprendizaje del alumnado.</p>\n<p>✅ Canva<br />✅ Wordwall<br />✅ Kahoot<br />✅ Liveworksheets<br />✅ Genially<br />✅ ARASAAC<br />✅ INTEF<br />✅ YouTube educativo</p>\n<p><strong>Recuerda</strong><br />Utilizaremos estas herramientas siempre con ayuda del maestro y de forma segura, responsable y adecuada a nuestra edad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309525338-ftac6i5wd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Seguridad digital</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Seguridad digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309525338-ftac6i5wd</odePageId>
+      <odeBlockId>block-1780329093006-obf810ado</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309525338-ftac6i5wd</odePageId>
+          <odeBlockId>block-1780329093006-obf810ado</odeBlockId>
+          <odeIdeviceId>idevice-1780329093004-n5dveeyk5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>¿Cómo usamos Internet de forma segura?</h1>
+<p><br />Cuando utilizamos ordenadores, tabletas o Internet debemos hacerlo siempre de forma responsable.</p>
+<h2><strong>Recuerda estas normas:</strong></h2>
+<p><br />✅ No compartas datos personales.</p>
+<p>✅ No digas tu dirección ni tu teléfono.</p>
+<p>✅ Utiliza Internet con ayuda de tu profesor o profesora.</p>
+<p>✅ Respeta a los demás cuando te comuniques en línea.</p>
+<p>✅ Pide ayuda si ves algo que te hace sentir incómodo.</p>
+<p>✅ Utiliza contraseñas seguras.</p>
+<h2>Nuestra huella digital</h2>
+<p>Todo lo que hacemos en Internet deja una huella.</p>
+<p>Por eso debemos pensar antes de compartir fotografías, comentarios o información.</p>
+<p></p>
+<h2>Compromiso digital</h2>
+<p><br />🌟 Ser respetuoso.</p>
+<p>🌟 Ser responsable.</p>
+<p>🌟 Ser cuidadoso con la información.</p>
+<p>🌟 Utilizar la tecnología para aprender.</p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 17_58_58.png" width="1536" height="1024" alt="" /></p>
+<p></p>
+<p>💡 Antes de compartir algo en Internet, piensa si es seguro y respetuoso.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780329093004-n5dveeyk5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>¿Cómo usamos Internet de forma segura?</h1>\n<p><br />Cuando utilizamos ordenadores, tabletas o Internet debemos hacerlo siempre de forma responsable.</p>\n<h2><strong>Recuerda estas normas:</strong></h2>\n<p><br />✅ No compartas datos personales.</p>\n<p>✅ No digas tu dirección ni tu teléfono.</p>\n<p>✅ Utiliza Internet con ayuda de tu profesor o profesora.</p>\n<p>✅ Respeta a los demás cuando te comuniques en línea.</p>\n<p>✅ Pide ayuda si ves algo que te hace sentir incómodo.</p>\n<p>✅ Utiliza contraseñas seguras.</p>\n<h2>Nuestra huella digital</h2>\n<p>Todo lo que hacemos en Internet deja una huella.</p>\n<p>Por eso debemos pensar antes de compartir fotografías, comentarios o información.</p>\n<p></p>\n<h2>Compromiso digital</h2>\n<p><br />🌟 Ser respetuoso.</p>\n<p>🌟 Ser responsable.</p>\n<p>🌟 Ser cuidadoso con la información.</p>\n<p>🌟 Utilizar la tecnología para aprender.</p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 17_58_58.png\" width=\"1536\" height=\"1024\" alt=\"\" /></p>\n<p></p>\n<p>💡 Antes de compartir algo en Internet, piensa si es seguro y respetuoso.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309568292-nkiiagps9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Línea temporal</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309568292-nkiiagps9</odePageId>
+      <odeBlockId>block-1780333760323-0q0fmeg9d</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309568292-nkiiagps9</odePageId>
+          <odeBlockId>block-1780333760323-0q0fmeg9d</odeBlockId>
+          <odeIdeviceId>idevice-1780333760319-rnl5kbbr7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>🗓️ Línea temporal del proyecto</h1>
+<h2><br />¿Cómo vamos a organizarnos?</h2>
+<p><br />Nuestro proyecto se realizará en varias sesiones. En cada sesión trabajaremos una parte diferente para conocer mejor nuestro entorno.</p>
+<p>Esta línea temporal nos ayudará a saber qué haremos en cada momento, cómo trabajaremos y qué herramientas utilizaremos.</p>
+<h2> <br />Sesión 1: Observamos nuestro entorno</h2>
+<p><br />👥 <strong>Agrupamiento</strong>: gran grupo.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: pizarra digital y Google Maps.<br />📝 <strong>Tarea</strong>: observamos imágenes, vídeos y mapas del colegio y del barrio.</p>
+<h2> <br />Sesión 2: Dibujamos nuestro barrio</h2>
+<p><br />👥 <strong>Agrupamiento</strong>: individual.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: Canva y tablets.<br />📝 <strong>Tarea</strong>: dibujamos un lugar importante de nuestro entorno y escribimos frases sencillas.</p>
+<h2> <br />Sesión 3: Juegos interactivos</h2>
+<p><br />👥 <strong>Agrupamiento</strong>: parejas.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: Wordwall y Educaplay.<br />📝 <strong>Tarea</strong>: realizamos juegos digitales sobre señales, normas y lugares del barrio.</p>
+<h2> <br />Sesión 4: Clasificamos elementos</h2>
+<p><br />👥 <strong>Agrupamiento</strong>: pequeños grupos.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: pizarra digital e imágenes digitales.<br />📝 <strong>Tarea</strong>: clasificamos elementos naturales y construidos del entorno.</p>
+<h2> <br />Sesión 5: Creamos el producto final</h2>
+<p><br />👥 <strong>Agrupamiento</strong>: grupos.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: Canva y tablets.<br />📝 <strong>Tarea</strong>: elaboramos el mural “Así es nuestro entorno”.</p>
+<h2> <br />Sesión 6: Presentamos el trabajo</h2>
+<p><br />👥 <strong>Agrupamiento</strong>: gran grupo.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: pizarra digital.<br />📝 <strong>Tarea</strong>: explicamos nuestro mural al resto de la clase.</p>
+<p><br /></p>
+<h4><a href="{{context_path}}/content/resources/7.1 Línea Temporal Jose Azor_Canva.pdf" title="7.1 Línea Temporal Jose Azor_Canva.pdf">📎 Descargar línea temporal del proyecto </a></h4>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/b26b7979-56a0-4b53-86f1-db1f2092e0a4.png" title="Línea temporal" width="1536" height="1024" style="border-width: 900px;" alt="Línea Temporal" /><br /></p>
+<h4><br /><strong>Recuerda</strong></h4>
+<p>Trabajaremos poco a poco, ayudándonos entre compañeros y utilizando la tecnología de forma segura y responsable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780333760319-rnl5kbbr7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>🗓️ Línea temporal del proyecto</h1>\n<h2><br />¿Cómo vamos a organizarnos?</h2>\n<p><br />Nuestro proyecto se realizará en varias sesiones. En cada sesión trabajaremos una parte diferente para conocer mejor nuestro entorno.</p>\n<p>Esta línea temporal nos ayudará a saber qué haremos en cada momento, cómo trabajaremos y qué herramientas utilizaremos.</p>\n<h2> <br />Sesión 1: Observamos nuestro entorno</h2>\n<p><br />👥 <strong>Agrupamiento</strong>: gran grupo.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: pizarra digital y Google Maps.<br />📝 <strong>Tarea</strong>: observamos imágenes, vídeos y mapas del colegio y del barrio.</p>\n<h2> <br />Sesión 2: Dibujamos nuestro barrio</h2>\n<p><br />👥 <strong>Agrupamiento</strong>: individual.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: Canva y tablets.<br />📝 <strong>Tarea</strong>: dibujamos un lugar importante de nuestro entorno y escribimos frases sencillas.</p>\n<h2> <br />Sesión 3: Juegos interactivos</h2>\n<p><br />👥 <strong>Agrupamiento</strong>: parejas.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: Wordwall y Educaplay.<br />📝 <strong>Tarea</strong>: realizamos juegos digitales sobre señales, normas y lugares del barrio.</p>\n<h2> <br />Sesión 4: Clasificamos elementos</h2>\n<p><br />👥 <strong>Agrupamiento</strong>: pequeños grupos.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: pizarra digital e imágenes digitales.<br />📝 <strong>Tarea</strong>: clasificamos elementos naturales y construidos del entorno.</p>\n<h2> <br />Sesión 5: Creamos el producto final</h2>\n<p><br />👥 <strong>Agrupamiento</strong>: grupos.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: Canva y tablets.<br />📝 <strong>Tarea</strong>: elaboramos el mural “Así es nuestro entorno”.</p>\n<h2> <br />Sesión 6: Presentamos el trabajo</h2>\n<p><br />👥 <strong>Agrupamiento</strong>: gran grupo.<br />📍 <strong>Espacio</strong>: aula.<br />💻 <strong>Herramientas</strong>: pizarra digital.<br />📝 <strong>Tarea</strong>: explicamos nuestro mural al resto de la clase.</p>\n<p><br /></p>\n<h4><a href=\"{{context_path}}/content/resources/7.1 Línea Temporal Jose Azor_Canva.pdf\" title=\"7.1 Línea Temporal Jose Azor_Canva.pdf\">📎 Descargar línea temporal del proyecto </a></h4>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/b26b7979-56a0-4b53-86f1-db1f2092e0a4.png\" title=\"Línea temporal\" width=\"1536\" height=\"1024\" style=\"border-width: 900px;\" alt=\"Línea Temporal\" /><br /></p>\n<h4><br /><strong>Recuerda</strong></h4>\n<p>Trabajaremos poco a poco, ayudándonos entre compañeros y utilizando la tecnología de forma segura y responsable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309642661-tjzdclvwu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309642661-tjzdclvwu</odePageId>
+      <odeBlockId>block-1780335465386-wq8diz6nt</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309642661-tjzdclvwu</odePageId>
+          <odeBlockId>block-1780335465386-wq8diz6nt</odeBlockId>
+          <odeIdeviceId>idevice-1780335465376-psed8z0ip</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>📖 Guía didáctica</h1>
+<h2><br />🎯 ¿A quién va dirigido?</h2>
+<p><br /><strong>Nivel educativo:</strong> 2.º de Educación Primaria</p>
+<p><strong>Áreas implicadas:</strong></p>
+<p>Conocimiento del Medio<br />Lengua Castellana<br />Educación Artística<br />Competencia Digital<br />Duración: 6 sesiones.</p>
+<p><strong>Metodología:</strong><br />Aprendizaje basado en proyectos (ABP), trabajo cooperativo, investigación guiada y uso responsable de herramientas digitales.</p>
+<h2> <br />🎯 Objetivos del proyecto</h2>
+<p><br />✅ Conocer mejor el entorno próximo.</p>
+<p>✅ Observar y recoger información sobre lugares importantes del entorno.</p>
+<p>✅ Utilizar herramientas digitales de forma segura y responsable.</p>
+<p>✅ Trabajar en equipo respetando a los compañeros y compañeras.</p>
+<p>✅ Comunicar información de forma oral y escrita.</p>
+<p>✅ Elaborar un producto final para compartir los aprendizajes realizados.</p>
+<h2> <br />📋 Relación entre actividades y criterios de evaluación</h2>
+<p><br /></p>
+<table border="1" style="width: 100.047%; height: 280.675px;">
+<tbody>
+<tr style="height: 51.875px;">
+<td style="width: 49.9291%; height: 51.875px;">
+<h2>Actividad</h2>
+</td>
+<td style="width: 49.9291%; height: 51.875px;">
+<h2>Criterio de evaluación</h2>
+</td>
+</tr>
+<tr style="height: 38.8px;">
+<td style="width: 49.9291%; height: 38.8px;">Observación del entorno<br /></td>
+<td style="width: 49.9291%; height: 38.8px;">Identifica elementos relevantes del entorno próximo.</td>
+</tr>
+<tr style="height: 56.8px;">
+<td style="width: 49.9291%; height: 56.8px;">Dibujamos nuestro barrio</td>
+<td style="width: 49.9291%; height: 56.8px;">Representa información mediante dibujos y textos sencillos.</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9291%; height: 32.8px;">Juegos interactivos</td>
+<td style="width: 49.9291%; height: 32.8px;">Utiliza herramientas digitales para aprender.</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9291%; height: 32.8px;">Clasificación de elementos</td>
+<td style="width: 49.9291%; height: 32.8px;">Diferencia elementos naturales y construidos.</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9291%; height: 32.8px;">Elaboración del producto final</td>
+<td style="width: 49.9291%; height: 32.8px;">Organiza y comunica información relevante.</td>
+</tr>
+<tr style="height: 34.8px;">
+<td style="width: 49.9291%; height: 34.8px;">Exposición oral</td>
+<td style="width: 49.9291%; height: 34.8px;">Expresa ideas y conclusiones de forma adecuada.<br /></td>
+</tr>
+</tbody>
+</table>
+<p><br /><br /> </p>
+<h2><br />🌍 Atención a la diversidad</h2>
+<p><br />Este proyecto se ha diseñado siguiendo los principios del Diseño Universal para el Aprendizaje (DUA).</p>
+<p>Se ofrecen diferentes formas de acceso a la información mediante imágenes, textos, recursos digitales y explicaciones orales.</p>
+<p>Las actividades permiten distintas formas de participación y expresión de los aprendizajes, favoreciendo la inclusión de todo el alumnado.</p>
+<p>Se utilizan apoyos visuales, trabajo cooperativo y herramientas digitales adaptadas a las necesidades del grupo.</p>
+<h2> <br />💻 Herramientas digitales utilizadas</h2>
+<p><br />✅ Canva</p>
+<p>✅ Padlet</p>
+<p>✅ Symbaloo</p>
+<p>✅ Wordwall</p>
+<p>✅ Google Maps</p>
+<p>✅ Pizarra Digital Interactiva</p>
+<h2> <br />📊 Evaluación</h2>
+<p>La evaluación del proyecto se realizará mediante:</p>
+<p>📋 Observación directa del alumnado.</p>
+<p>📋 Participación en las actividades propuestas.</p>
+<p>📋 Lista de cotejo.</p>
+<p>📋 Rúbrica del producto final.</p>
+<p>📋 Exposición oral del trabajo realizado.</p>
+<p>La evaluación será continua y permitirá valorar tanto el proceso de aprendizaje como el resultado final.</p>
+<p> <br />📌 Observaciones para el profesorado<br />Se recomienda adaptar las actividades al ritmo de aprendizaje del alumnado y fomentar la participación activa mediante metodologías motivadoras y el uso responsable de las tecnologías digitales.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_45_22.png" title="Guía didáctica" width="1536" height="1024" alt="Guía didáctica" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780335465376-psed8z0ip","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>📖 Guía didáctica</h1>\n<h2><br />🎯 ¿A quién va dirigido?</h2>\n<p><br /><strong>Nivel educativo:</strong> 2.º de Educación Primaria</p>\n<p><strong>Áreas implicadas:</strong></p>\n<p>Conocimiento del Medio<br />Lengua Castellana<br />Educación Artística<br />Competencia Digital<br />Duración: 6 sesiones.</p>\n<p><strong>Metodología:</strong><br />Aprendizaje basado en proyectos (ABP), trabajo cooperativo, investigación guiada y uso responsable de herramientas digitales.</p>\n<h2> <br />🎯 Objetivos del proyecto</h2>\n<p><br />✅ Conocer mejor el entorno próximo.</p>\n<p>✅ Observar y recoger información sobre lugares importantes del entorno.</p>\n<p>✅ Utilizar herramientas digitales de forma segura y responsable.</p>\n<p>✅ Trabajar en equipo respetando a los compañeros y compañeras.</p>\n<p>✅ Comunicar información de forma oral y escrita.</p>\n<p>✅ Elaborar un producto final para compartir los aprendizajes realizados.</p>\n<h2> <br />📋 Relación entre actividades y criterios de evaluación</h2>\n<p><br /></p>\n<table border=\"1\" style=\"width: 100.047%; height: 280.675px;\">\n<tbody>\n<tr style=\"height: 51.875px;\">\n<td style=\"width: 49.9291%; height: 51.875px;\">\n<h2>Actividad</h2>\n</td>\n<td style=\"width: 49.9291%; height: 51.875px;\">\n<h2>Criterio de evaluación</h2>\n</td>\n</tr>\n<tr style=\"height: 38.8px;\">\n<td style=\"width: 49.9291%; height: 38.8px;\">Observación del entorno<br /></td>\n<td style=\"width: 49.9291%; height: 38.8px;\">Identifica elementos relevantes del entorno próximo.</td>\n</tr>\n<tr style=\"height: 56.8px;\">\n<td style=\"width: 49.9291%; height: 56.8px;\">Dibujamos nuestro barrio</td>\n<td style=\"width: 49.9291%; height: 56.8px;\">Representa información mediante dibujos y textos sencillos.</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9291%; height: 32.8px;\">Juegos interactivos</td>\n<td style=\"width: 49.9291%; height: 32.8px;\">Utiliza herramientas digitales para aprender.</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9291%; height: 32.8px;\">Clasificación de elementos</td>\n<td style=\"width: 49.9291%; height: 32.8px;\">Diferencia elementos naturales y construidos.</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9291%; height: 32.8px;\">Elaboración del producto final</td>\n<td style=\"width: 49.9291%; height: 32.8px;\">Organiza y comunica información relevante.</td>\n</tr>\n<tr style=\"height: 34.8px;\">\n<td style=\"width: 49.9291%; height: 34.8px;\">Exposición oral</td>\n<td style=\"width: 49.9291%; height: 34.8px;\">Expresa ideas y conclusiones de forma adecuada.<br /></td>\n</tr>\n</tbody>\n</table>\n<p><br /><br /> </p>\n<h2><br />🌍 Atención a la diversidad</h2>\n<p><br />Este proyecto se ha diseñado siguiendo los principios del Diseño Universal para el Aprendizaje (DUA).</p>\n<p>Se ofrecen diferentes formas de acceso a la información mediante imágenes, textos, recursos digitales y explicaciones orales.</p>\n<p>Las actividades permiten distintas formas de participación y expresión de los aprendizajes, favoreciendo la inclusión de todo el alumnado.</p>\n<p>Se utilizan apoyos visuales, trabajo cooperativo y herramientas digitales adaptadas a las necesidades del grupo.</p>\n<h2> <br />💻 Herramientas digitales utilizadas</h2>\n<p><br />✅ Canva</p>\n<p>✅ Padlet</p>\n<p>✅ Symbaloo</p>\n<p>✅ Wordwall</p>\n<p>✅ Google Maps</p>\n<p>✅ Pizarra Digital Interactiva</p>\n<h2> <br />📊 Evaluación</h2>\n<p>La evaluación del proyecto se realizará mediante:</p>\n<p>📋 Observación directa del alumnado.</p>\n<p>📋 Participación en las actividades propuestas.</p>\n<p>📋 Lista de cotejo.</p>\n<p>📋 Rúbrica del producto final.</p>\n<p>📋 Exposición oral del trabajo realizado.</p>\n<p>La evaluación será continua y permitirá valorar tanto el proceso de aprendizaje como el resultado final.</p>\n<p> <br />📌 Observaciones para el profesorado<br />Se recomienda adaptar las actividades al ritmo de aprendizaje del alumnado y fomentar la participación activa mediante metodologías motivadoras y el uso responsable de las tecnologías digitales.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 19_45_22.png\" title=\"Guía didáctica\" width=\"1536\" height=\"1024\" alt=\"Guía didáctica\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309667763-t0ycoeezl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>10. Evaluación</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309667763-t0ycoeezl</odePageId>
+      <odeBlockId>block-1780337007116-l5beb67i3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309667763-t0ycoeezl</odePageId>
+          <odeBlockId>block-1780337007116-l5beb67i3</odeBlockId>
+          <odeIdeviceId>idevice-1780337007114-du8f443vh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>📊 Evaluación del proyecto</h1>
+<h2><br />🎯 ¿Cómo vamos a ser evaluados?</h2>
+<p>Durante este proyecto se valorará la participación, el esfuerzo, el trabajo en equipo, el uso responsable de las herramientas digitales y la calidad del producto final elaborado.</p>
+<p>La evaluación nos ayudará a conocer todo lo que hemos aprendido y a seguir mejorando.</p>
+<h2> <br />📋 Instrumentos de evaluación</h2>
+<p>Para evaluar este proyecto utilizaremos diferentes instrumentos:</p>
+<p>✅ Observación directa.</p>
+<p>✅ Participación en las actividades.</p>
+<p>✅ Lista de cotejo.</p>
+<p>✅ Rúbrica del producto final.</p>
+<p>✅ Exposición oral.</p>
+<h2> <br />⭐ Rúbrica del producto final</h2>
+<p>La rúbrica permitirá valorar aspectos importantes del trabajo realizado durante el proyecto.</p>
+<p>Se tendrán en cuenta los siguientes aspectos:</p>
+<p>🔹 Participación activa en las actividades.</p>
+<p>🔹 Trabajo cooperativo y respeto hacia los compañeros.</p>
+<p>🔹 Uso adecuado de las herramientas digitales.</p>
+<p>🔹 Calidad de la información recopilada.</p>
+<p>🔹 Presentación del producto final.</p>
+<p>🔹 Exposición oral y comunicación de los aprendizajes.</p>
+<p><img src="{{context_path}}/content/resources/mceclip3.png" /></p>
+<h2> <br />✔️ Lista de cotejo</h2>
+<p><br />□ Participa activamente en las actividades.</p>
+<p>□ Respeta las opiniones y aportaciones de sus compañeros.</p>
+<p>□ Utiliza correctamente las herramientas digitales.</p>
+<p>□ Aporta información relevante al proyecto.</p>
+<p>□ Colabora en la elaboración del producto final.</p>
+<p>□ Expone sus ideas de forma clara y adecuada.</p>
+<p><br /></p>
+<p>El profesorado utilizará esta lista de cotejo para observar la participación y el uso adecuado de las herramientas digitales.</p>
+<p><img src="{{context_path}}/content/resources/mceclip2.png" /></p>
+<p><br /></p>
+<h2><br />🏆 ¿Qué valoraremos?</h2>
+<p><br />🌟 El interés por aprender.</p>
+<p>🌟 La participación en las actividades.</p>
+<p>🌟 El trabajo cooperativo.</p>
+<p>🌟 La creatividad.</p>
+<p>🌟 El uso responsable de las tecnologías digitales.</p>
+<p>🌟 La calidad del producto final.</p>
+<p>🌟 La capacidad para comunicar los aprendizajes adquiridos.</p>
+<h2> <br />💬 Autoevaluación</h2>
+<p>Al finalizar el proyecto, cada alumno y alumna reflexionará sobre su propio aprendizaje respondiendo a preguntas sencillas sobre lo que ha aprendido, cómo ha trabajado y qué puede mejorar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780337007114-du8f443vh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>📊 Evaluación del proyecto</h1>\n<h2><br />🎯 ¿Cómo vamos a ser evaluados?</h2>\n<p>Durante este proyecto se valorará la participación, el esfuerzo, el trabajo en equipo, el uso responsable de las herramientas digitales y la calidad del producto final elaborado.</p>\n<p>La evaluación nos ayudará a conocer todo lo que hemos aprendido y a seguir mejorando.</p>\n<h2> <br />📋 Instrumentos de evaluación</h2>\n<p>Para evaluar este proyecto utilizaremos diferentes instrumentos:</p>\n<p>✅ Observación directa.</p>\n<p>✅ Participación en las actividades.</p>\n<p>✅ Lista de cotejo.</p>\n<p>✅ Rúbrica del producto final.</p>\n<p>✅ Exposición oral.</p>\n<h2> <br />⭐ Rúbrica del producto final</h2>\n<p>La rúbrica permitirá valorar aspectos importantes del trabajo realizado durante el proyecto.</p>\n<p>Se tendrán en cuenta los siguientes aspectos:</p>\n<p>🔹 Participación activa en las actividades.</p>\n<p>🔹 Trabajo cooperativo y respeto hacia los compañeros.</p>\n<p>🔹 Uso adecuado de las herramientas digitales.</p>\n<p>🔹 Calidad de la información recopilada.</p>\n<p>🔹 Presentación del producto final.</p>\n<p>🔹 Exposición oral y comunicación de los aprendizajes.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip3.png\" /></p>\n<h2> <br />✔️ Lista de cotejo</h2>\n<p><br />□ Participa activamente en las actividades.</p>\n<p>□ Respeta las opiniones y aportaciones de sus compañeros.</p>\n<p>□ Utiliza correctamente las herramientas digitales.</p>\n<p>□ Aporta información relevante al proyecto.</p>\n<p>□ Colabora en la elaboración del producto final.</p>\n<p>□ Expone sus ideas de forma clara y adecuada.</p>\n<p><br /></p>\n<p>El profesorado utilizará esta lista de cotejo para observar la participación y el uso adecuado de las herramientas digitales.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip2.png\" /></p>\n<p><br /></p>\n<h2><br />🏆 ¿Qué valoraremos?</h2>\n<p><br />🌟 El interés por aprender.</p>\n<p>🌟 La participación en las actividades.</p>\n<p>🌟 El trabajo cooperativo.</p>\n<p>🌟 La creatividad.</p>\n<p>🌟 El uso responsable de las tecnologías digitales.</p>\n<p>🌟 La calidad del producto final.</p>\n<p>🌟 La capacidad para comunicar los aprendizajes adquiridos.</p>\n<h2> <br />💬 Autoevaluación</h2>\n<p>Al finalizar el proyecto, cada alumno y alumna reflexionará sobre su propio aprendizaje respondiendo a preguntas sencillas sobre lo que ha aprendido, cómo ha trabajado y qué puede mejorar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780309678180-d53wsbfk8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>11. Créditos</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>11. Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780309678180-d53wsbfk8</odePageId>
+      <odeBlockId>block-1780338966061-oleo46w6z</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780309678180-d53wsbfk8</odePageId>
+          <odeBlockId>block-1780338966061-oleo46w6z</odeBlockId>
+          <odeIdeviceId>idevice-1780338966054-on0as91ff</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>📚 Créditos y agradecimientos</h1>
+<p><br /></p>
+<p>Este proyecto ha sido elaborado por José Francisco Azor Cruz como producto final de la formación en Competencia Digital Docente B2. Está destinado al alumnado de 2º de Educación Primaria.</p>
+<p>Para su realización se han utilizado diferentes recursos digitales, herramientas educativas e imágenes con fines didácticos y educativos.</p>
+<p>Agradecemos la colaboración de todas las personas e instituciones que facilitan recursos para mejorar la enseñanza y el aprendizaje.<br /></p>
+<p><br /></p>
+<h2>🛠️ Herramientas utilizadas</h2>
+<p><br /></p>
+<p>✅ eXeLearning</p>
+<p>✅ Padlet</p>
+<p>✅ Symbaloo</p>
+<p>✅ Canva</p>
+<p>✅ Wordwall</p>
+<p>✅ Kahoot</p>
+<p>✅ Liveworksheets</p>
+<p>✅ Genially</p>
+<p>✅ ARASAAC</p>
+<p>✅ YouTube Educativo<br /></p>
+<p><br /></p>
+<h2>🖼️ Recursos gráficos</h2>
+<p><br /></p>
+<p>Las imágenes utilizadas en este proyecto tienen carácter educativo y han sido elaboradas específicamente para el proyecto o proceden de bancos de imágenes libres de derechos para uso educativo.<br /></p>
+<p><br /></p>
+<h2>👨‍🏫 Autor del proyecto</h2>
+<p>José Azor<br />Tutor de 2.º de Educación Primaria<br />CDPC Virgen del Mar (Almería)</p>
+<p><br /></p>
+<h2>📄 Licencia</h2>
+<p>Este material se comparte con fines exclusivamente educativos.</p>
+<h2>Licencia Creative Commons BY-NC-SA 4.0 <img src="{{context_path}}/content/resources/mceclip4.png" width="123" height="53" /></h2>
+<p>Este material puede compartirse y adaptarse siempre que se reconozca la autoría, no se utilice con fines comerciales y las obras derivadas se compartan bajo la misma licencia.</p>
+<p>📥 Descargar archivo editable (.elp) (enlace disponible tras la publicación del proyecto)</p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 20_46_51.png" width="1536" height="1024" alt="" /><br /></p>
+<p></p>
+<h2>📄 Descripción del recurso<br /> </h2>
+<p>"Exploramos nuestro entorno" es un proyecto interdisciplinar para 2.º de Educación Primaria centrado en el conocimiento del entorno próximo, el trabajo cooperativo, la competencia digital y la elaboración de un producto final colaborativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780338966054-on0as91ff","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>📚 Créditos y agradecimientos</h1>\n<p><br /></p>\n<p>Este proyecto ha sido elaborado por José Francisco Azor Cruz como producto final de la formación en Competencia Digital Docente B2. Está destinado al alumnado de 2º de Educación Primaria.</p>\n<p>Para su realización se han utilizado diferentes recursos digitales, herramientas educativas e imágenes con fines didácticos y educativos.</p>\n<p>Agradecemos la colaboración de todas las personas e instituciones que facilitan recursos para mejorar la enseñanza y el aprendizaje.<br /></p>\n<p><br /></p>\n<h2>🛠️ Herramientas utilizadas</h2>\n<p><br /></p>\n<p>✅ eXeLearning</p>\n<p>✅ Padlet</p>\n<p>✅ Symbaloo</p>\n<p>✅ Canva</p>\n<p>✅ Wordwall</p>\n<p>✅ Kahoot</p>\n<p>✅ Liveworksheets</p>\n<p>✅ Genially</p>\n<p>✅ ARASAAC</p>\n<p>✅ YouTube Educativo<br /></p>\n<p><br /></p>\n<h2>🖼️ Recursos gráficos</h2>\n<p><br /></p>\n<p>Las imágenes utilizadas en este proyecto tienen carácter educativo y han sido elaboradas específicamente para el proyecto o proceden de bancos de imágenes libres de derechos para uso educativo.<br /></p>\n<p><br /></p>\n<h2>👨‍🏫 Autor del proyecto</h2>\n<p>José Azor<br />Tutor de 2.º de Educación Primaria<br />CDPC Virgen del Mar (Almería)</p>\n<p><br /></p>\n<h2>📄 Licencia</h2>\n<p>Este material se comparte con fines exclusivamente educativos.</p>\n<h2>Licencia Creative Commons BY-NC-SA 4.0 <img src=\"{{context_path}}/content/resources/mceclip4.png\" width=\"123\" height=\"53\" /></h2>\n<p>Este material puede compartirse y adaptarse siempre que se reconozca la autoría, no se utilice con fines comerciales y las obras derivadas se compartan bajo la misma licencia.</p>\n<p>📥 Descargar archivo editable (.elp) (enlace disponible tras la publicación del proyecto)</p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 1 jun 2026, 20_46_51.png\" width=\"1536\" height=\"1024\" alt=\"\" /><br /></p>\n<p></p>\n<h2>📄 Descripción del recurso<br /> </h2>\n<p>\"Exploramos nuestro entorno\" es un proyecto interdisciplinar para 2.º de Educación Primaria centrado en el conocimiento del entorno próximo, el trabajo cooperativo, la competencia digital y la elaboración de un producto final colaborativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
